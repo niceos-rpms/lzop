@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.lzop.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "lzop",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lzop"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.04-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2d21588bc9fd55e5b15bea470ad40169b091bb001e35aed904a2eac2bb3604e0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f3ab8ca25b52af03cd1d054891157879184b16a5e0f284d9e2ca4192db5974b2"
+        }
+      ],
+      "purl": "pkg:rpm/lzop@1.04-1",
+      "type": "library",
+      "version": "1.04-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7e72b62a8a60aff5200a047eea0773a8fb205caf7acbe1774d95147f305a2f41"
+        }
+      ],
+      "name": "lzop-1.04.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.lzop.org//download/lzop-1.04.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lzop-1.04.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.lzop.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "lzop",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lzop"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.04-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2d21588bc9fd55e5b15bea470ad40169b091bb001e35aed904a2eac2bb3604e0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f3ab8ca25b52af03cd1d054891157879184b16a5e0f284d9e2ca4192db5974b2"
+        }
+      ],
+      "purl": "pkg:rpm/lzop@1.04-1",
+      "type": "library",
+      "version": "1.04-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

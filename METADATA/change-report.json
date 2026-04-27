@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "lzop",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.04-1",
+        "old": "1.04-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "lzop",
+        "old": "lzop"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.04",
+        "old": "1.04"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "lzop-1.04.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "2d21588bc9fd55e5b15bea470ad40169b091bb001e35aed904a2eac2bb3604e0",
+      "exists_in_core": true,
+      "new_sha256": "2d21588bc9fd55e5b15bea470ad40169b091bb001e35aed904a2eac2bb3604e0",
+      "old_lock_sha256": "2d21588bc9fd55e5b15bea470ad40169b091bb001e35aed904a2eac2bb3604e0"
+    },
+    "spec_file": "lzop.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "lzop",
+  "run_id": "20260427T175349Z"
+}

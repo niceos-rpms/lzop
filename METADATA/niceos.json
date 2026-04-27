@@ -1,0 +1,96 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:lzop:lzop:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "lzo-devel",
+      "make"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/lzop@1.04-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f3ab8ca25b52af03cd1d054891157879184b16a5e0f284d9e2ca4192db5974b2",
+  "metadata_format": 2,
+  "package_dir": "lzop",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/lzop.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "lzop-1.04.tar.gz",
+        "gost12": "4a7a128dec3249572007b97d5a7c24b8b5fea7107a890e5aba730d0432fda173",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "lzop-1.04.tar.gz",
+        "remote_url": "https://www.lzop.org//download/lzop-1.04.tar.gz",
+        "sha256": "7e72b62a8a60aff5200a047eea0773a8fb205caf7acbe1774d95147f305a2f41",
+        "size": 393483,
+        "token": "https://www.lzop.org//download/lzop-1.04.tar.gz",
+        "wanted": "lzop-1.04.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.04-1",
+    "gost12": "3997085221db3af4cb18d448f90935d36f869ffec6d214eb989981f95c051a65",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "lzop",
+    "preprocessed_sha256": "5d1a40641f0c1145243e9af7c7a2729872d0b78797e6734fd1e5af2c88abc518",
+    "release": "1",
+    "sha256": "2d21588bc9fd55e5b15bea470ad40169b091bb001e35aed904a2eac2bb3604e0",
+    "summary": "Real-time file compressor",
+    "url": "https://www.lzop.org/",
+    "version": "1.04"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.lzop.org"
+    ]
+  }
+}

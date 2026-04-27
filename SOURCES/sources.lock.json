@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "lzop-1.04.tar.gz",
+      "gost12": "4a7a128dec3249572007b97d5a7c24b8b5fea7107a890e5aba730d0432fda173",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "lzop-1.04.tar.gz",
+      "remote_url": "https://www.lzop.org//download/lzop-1.04.tar.gz",
+      "sha256": "7e72b62a8a60aff5200a047eea0773a8fb205caf7acbe1774d95147f305a2f41",
+      "size": 393483,
+      "token": "https://www.lzop.org//download/lzop-1.04.tar.gz",
+      "wanted": "lzop-1.04.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "lzop",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.04-1",
+    "name": "lzop",
+    "release": "1",
+    "version": "1.04"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "lzop.spec",
+    "gost12": "3997085221db3af4cb18d448f90935d36f869ffec6d214eb989981f95c051a65",
+    "preprocessed_sha256": "5d1a40641f0c1145243e9af7c7a2729872d0b78797e6734fd1e5af2c88abc518",
+    "sha256": "2d21588bc9fd55e5b15bea470ad40169b091bb001e35aed904a2eac2bb3604e0"
+  }
+}
